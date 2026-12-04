@@ -389,6 +389,7 @@ def level_layout():
     root.bind('<KeyRelease>', lambda event: on_key_release(event))
     root.bind('<space>', lambda event: player_shoot(event, bullets, player, main_area))
 
+
 def main(level, player_lifes, enemy_speed, score):
     """ INCREASTE DIFFUCLITY AS LEVEL PROGRESSES """
     if level == 0 and len(enemies_coords) == 0:
@@ -411,6 +412,9 @@ def main(level, player_lifes, enemy_speed, score):
 
     root.after(17, lambda: main(level, player_lifes, enemy_speed, score))
 
+
 if __name__ == "__main__":
     main(level, player_lifes, enemy_speed, score)
+      ▶ # [4/4] spawn: npm failed with exit code - and signal -. Could not find executable "npm" in PATH.
+      ▶ # [4/4] spawn: npm failed with exit code - and signal -. Could not find executable "npm" in PATH.
     root.mainloop()
