@@ -415,6 +415,4 @@ def main(level, player_lifes, enemy_speed, score):
 
 if __name__ == "__main__":
     main(level, player_lifes, enemy_speed, score)
-      ▶ # [4/4] spawn: npm failed with exit code - and signal -. Could not find executable "npm" in PATH.
-      ▶ # [4/4] spawn: npm failed with exit code - and signal -. Could not find executable "npm" in PATH.
     root.mainloop()
